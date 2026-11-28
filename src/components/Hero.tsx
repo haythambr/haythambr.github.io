@@ -93,13 +93,6 @@ export function Hero() {
       <div className="container-x relative grid items-center gap-14 lg:grid-cols-[1.25fr_1fr] [&>*]:min-w-0">
         <div>
           <motion.div {...item(0)} className="mb-7 flex flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-2 rounded-full border border-lime/30 bg-lime/10 px-3 py-1 text-sm text-lime">
-              <span className="relative flex size-2">
-                <span className="absolute inline-flex size-full animate-ping rounded-full bg-lime opacity-60" />
-                <span className="relative inline-flex size-2 rounded-full bg-lime" />
-              </span>
-              Available for freelance work
-            </span>
             <span className="inline-flex items-center gap-1.5 text-sm text-fg-3">
               <MapPin size={14} /> {profile.location}
             </span>
